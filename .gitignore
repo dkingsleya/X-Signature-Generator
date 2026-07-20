@@ -1,45 +1,40 @@
 ```
 # Dependencies
 node_modules/
-vendor/
+.pnpm-store/
+.yarn/
+.yarn-cache/
 
 # Build outputs
-dist/
-build/
-.next/
-.nuxt/
-out/
+tauri-app/src-tauri/target/
+tauri-app/src-tauri/build/
 
-# Rust/Cargo
-target/
-Cargo.lock
-
-# TypeScript/JavaScript
-*.tsbuildinfo
-*.js.map
-*.jsx.map
-*.ts.map
-
-# Environment variables
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
 .env
 .env.local
-.env.*
-!.env.example
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS files
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
 # Logs
 *.log
 
-# Coverage
-coverage/
-.nyc_output/
+# Temporary files
+*.tmp
+*.temp
+*~
 ```
